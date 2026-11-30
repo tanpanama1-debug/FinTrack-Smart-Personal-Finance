@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack – Smart Personal Finance",
+  "description": "Dashboard manajemen keuangan pribadi modern untuk mencatat transaksi, memantau saldo, mengelola anggaran bulanan, dan menganalisis laporan keuangan dalam Rupiah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
